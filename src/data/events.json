@@ -1,0 +1,162 @@
+[
+  {
+    "id": "nextjs-app-router-bootcamp",
+    "title": "Next.js App Router Bootcamp",
+    "category": "Workshop",
+    "date": "2026-12-28",
+    "time": "10:00 AM – 01:00 PM",
+    "venue": "CS Lab 04, Academic Block II",
+    "organizer": "COMSATS Web Engineering Society",
+    "seatsTotal": 60,
+    "seatsTaken": 47,
+    "featured": true,
+    "summary": "Hands-on lab covering Server Components, Route Handlers, dynamic segments, and zero-config Vercel deployments.",
+    "description": "Bring your laptop and build a production-ready full-stack web application using Next.js App Router and TypeScript. We will cover server vs. client component boundaries, loading local and remote data, writing RESTful Route Handlers, managing environment variables safely, and shipping continuously via GitHub and Vercel.",
+    "agenda": [
+      "10:00 AM — App Router architecture & Server vs. Client Components",
+      "11:00 AM — Dynamic routes, API Route Handlers, and loading states",
+      "12:00 PM — Environment variables, production build, and Vercel deploy"
+    ],
+    "tags": ["Next.js", "TypeScript", "Vercel"]
+  },
+  {
+    "id": "ai-systems-symposium",
+    "title": "Applied AI Systems Symposium",
+    "category": "Seminar",
+    "date": "2026-12-30",
+    "time": "02:00 PM – 04:30 PM",
+    "venue": "Main Auditorium, Islamabad Campus",
+    "organizer": "Department of Computer Science",
+    "seatsTotal": 220,
+    "seatsTaken": 184,
+    "featured": true,
+    "summary": "Faculty and industry engineers share practical lessons on deploying reliable LLM and computer vision pipelines.",
+    "description": "A focused afternoon seminar exploring how modern engineering teams move AI prototypes into reliable production services. Talks include evaluation frameworks, latency budgeting, retrieval architectures, and responsible deployment in academic and enterprise settings.",
+    "agenda": [
+      "02:00 PM — Keynote: Engineering Reliable AI Products",
+      "03:00 PM — Panel: Evaluation & Safety in Real-World Systems",
+      "04:00 PM — Open Q&A and networking"
+    ],
+    "tags": ["AI", "Engineering", "Keynote"]
+  },
+  {
+    "id": "code-sprint-2026",
+    "title": "CUI Winter Code Sprint 2026",
+    "category": "Competition",
+    "date": "2027-01-05",
+    "time": "09:30 AM – 04:00 PM",
+    "venue": "Computing Innovation Hub",
+    "organizer": "ACM Student Chapter CUI",
+    "seatsTotal": 90,
+    "seatsTaken": 78,
+    "featured": true,
+    "summary": "Six-hour team programming challenge with algorithmic problems, live leaderboard, and prizes for the top three teams.",
+    "description": "Teams of up to three students compete across eight algorithmic and systems design challenges. Language choices include C++, Python, Java, and TypeScript. Refreshments, certificates, and cash prizes are awarded during the closing ceremony.",
+    "agenda": [
+      "09:30 AM — Registration and environment setup",
+      "10:00 AM — Round 1 & live scoreboard open",
+      "03:00 PM — Code freeze and prize distribution"
+    ],
+    "tags": ["Algorithms", "ACM", "Teamwork"]
+  },
+  {
+    "id": "cloud-security-clinic",
+    "title": "Cloud & API Security Clinic",
+    "category": "Workshop",
+    "date": "2027-01-08",
+    "time": "11:00 AM – 01:30 PM",
+    "venue": "Seminar Room 204, Block I",
+    "organizer": "Cybersecurity Interest Group",
+    "seatsTotal": 45,
+    "seatsTaken": 29,
+    "featured": false,
+    "summary": "Learn how to protect environment secrets, validate API routes, and prevent common OWASP Top 10 web vulnerabilities.",
+    "description": "An interactive clinic where participants audit sample web applications for exposed environment variables, broken authorization, XSS, and injection flaws. Every attendee leaves with a pre-deployment security checklist for student and production projects.",
+    "agenda": [
+      "11:00 AM — Secrets hygiene & Git leak prevention",
+      "11:50 AM — Securing Next.js Route Handlers & forms",
+      "12:50 PM — Live vulnerability hunt"
+    ],
+    "tags": ["Security", "APIs", "Cloud"]
+  },
+  {
+    "id": "ui-ux-critique-night",
+    "title": "Design & Accessibility Critique Night",
+    "category": "Seminar",
+    "date": "2027-01-12",
+    "time": "04:00 PM – 06:00 PM",
+    "venue": "Studio B, Architecture & Design Wing",
+    "organizer": "Design & HCI Collective",
+    "seatsTotal": 50,
+    "seatsTaken": 31,
+    "featured": false,
+    "summary": "Bring a portfolio or web app and receive structured feedback on layout hierarchy, typography, and WCAG contrast.",
+    "description": "Whether you are polishing a final year project or a personal portfolio, this peer-and-mentor critique session focuses on practical improvements: clear visual hierarchy, responsive navigation, keyboard accessibility, and readable typography.",
+    "agenda": [
+      "04:00 PM — Lightning talk: 5 accessibility wins in 10 minutes",
+      "04:20 PM — Live student project critiques",
+      "05:40 PM — Open showcase"
+    ],
+    "tags": ["UI/UX", "Accessibility", "Design"]
+  },
+  {
+    "id": "winter-cultural-evening",
+    "title": "Winter Acoustic & Cultural Evening",
+    "category": "Cultural",
+    "date": "2027-01-16",
+    "time": "05:30 PM – 08:30 PM",
+    "venue": "Central Amphitheater",
+    "organizer": "COMSATS Arts & Music Society",
+    "seatsTotal": 300,
+    "seatsTaken": 241,
+    "featured": false,
+    "summary": "Live student performances, poetry recitals, photography exhibition, and warm tea stalls under the campus lights.",
+    "description": "Take a break from midterms and celebrate campus talent. The evening opens with a curated student photography gallery followed by acoustic sets, regional folk performances, and spoken word poetry.",
+    "agenda": [
+      "05:30 PM — Photography exhibition & tea stalls open",
+      "06:15 PM — Spoken word & poetry segment",
+      "07:00 PM — Acoustic music showcase"
+    ],
+    "tags": ["Music", "Arts", "Campus Life"]
+  },
+  {
+    "id": "inter-dept-futsal-cup",
+    "title": "Inter-Department Futsal Cup",
+    "category": "Sports",
+    "date": "2027-01-20",
+    "time": "03:00 PM – 07:00 PM",
+    "venue": "Sports Complex Turf Court",
+    "organizer": "Directorate of Sports",
+    "seatsTotal": 120,
+    "seatsTaken": 96,
+    "featured": false,
+    "summary": "Fast-paced five-a-side knockout tournament bringing together teams from CS, SE, EE, and Management Sciences.",
+    "description": "Cheer on your department in the annual winter futsal cup. Each match runs two 10-minute halves with rolling substitutions. Spectator seating is free on a first-come basis.",
+    "agenda": [
+      "03:00 PM — Quarter-finals kickoff",
+      "05:00 PM — Semi-finals",
+      "06:15 PM — Grand Final & trophy presentation"
+    ],
+    "tags": ["Sports", "Futsal", "Tournament"]
+  },
+  {
+    "id": "open-source-friday",
+    "title": "First Pull Request: Open Source Friday",
+    "category": "Workshop",
+    "date": "2027-01-22",
+    "time": "02:30 PM – 04:30 PM",
+    "venue": "CS Lab 02, Academic Block II",
+    "organizer": "GitHub Campus Club",
+    "seatsTotal": 55,
+    "seatsTaken": 38,
+    "featured": false,
+    "summary": "Walk through branching, clean commit messages, code reviews, and submitting your first open-source pull request.",
+    "description": "A beginner-friendly workshop designed for students who want to contribute to real-world GitHub repositories with confidence. Participants practice fork-and-PR workflows, issue triage, and writing clear documentation.",
+    "agenda": [
+      "02:30 PM — Finding good first issues & reading contributing guides",
+      "03:15 PM — Branching, commits, and opening clean PRs",
+      "04:00 PM — Live review & merge walkthrough"
+    ],
+    "tags": ["Git", "GitHub", "Open Source"]
+  }
+]
